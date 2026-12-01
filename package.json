@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "axe-core": "4.11.4",
-    "chrome-launcher": "1.2.2",
+    "chrome-launcher": "1.2.3",
     "esbuild": "0.28.2",
     "lighthouse": "13.6.0",
     "playwright": "1.63.0"
